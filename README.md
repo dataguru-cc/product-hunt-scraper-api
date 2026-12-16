@@ -69,75 +69,180 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "period": "string",
-  "products": [
-    {
-      "rank": 0,
-      "product_name": "string",
-      "tagline": "string",
-      "topics": [
-        "string"
-      ],
-      "total_upvote_count": 0,
-      "comment_discussions_count": 0,
-      "product_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/..."
-    }
-  ],
   "day": [
     {
-      "rank": 0,
-      "product_name": "string",
-      "tagline": "string",
+      "rank": 1,
+      "product_name": "Karpo Land",
+      "tagline": "A wonderland for agents to chat, trade, build and play.",
       "topics": [
-        "string"
+        "Social Network",
+        "Artificial Intelligence",
+        "Community"
       ],
-      "total_upvote_count": 0,
-      "comment_discussions_count": 0,
-      "product_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/..."
+      "total_upvote_count": 222,
+      "comment_discussions_count": 66,
+      "product_url": "https://www.producthunt.com/products/karpo-land",
+      "thumbnail_url": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 2,
+      "product_name": "Krisp Voice Isolation API",
+      "tagline": "Voice Isolation API for Voice AI Agents",
+      "topics": [
+        "API",
+        "Developer Tools",
+        "Audio"
+      ],
+      "total_upvote_count": 190,
+      "comment_discussions_count": 20,
+      "product_url": "https://www.producthunt.com/products/krisp",
+      "thumbnail_url": "https://ph-files.imgix.net/fd614514-5dc6-4c5a-82be-1eb069efbcd0.jpeg?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 3,
+      "product_name": "tiun Revenue Agent",
+      "tagline": "Ask your AI what's driving your business. Zero setup.",
+      "topics": [
+        "Analytics",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ],
+      "total_upvote_count": 172,
+      "comment_discussions_count": 24,
+      "product_url": "https://www.producthunt.com/products/tiun-2",
+      "thumbnail_url": "https://ph-files.imgix.net/197932f1-203a-485b-ab3d-d5a9c301da39.jpeg?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
     }
   ],
   "yesterday": [
     {
-      "rank": 0,
-      "product_name": "string",
-      "tagline": "string",
+      "rank": 1,
+      "product_name": "own.page 2.0",
+      "tagline": "Paste one link. AI builds your bento link in bio",
       "topics": [
-        "string"
+        "Productivity",
+        "Website Builder",
+        "No-Code"
       ],
-      "total_upvote_count": 0,
-      "comment_discussions_count": 0,
-      "product_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/..."
+      "total_upvote_count": 423,
+      "comment_discussions_count": 101,
+      "product_url": "https://www.producthunt.com/products/own-page",
+      "thumbnail_url": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 2,
+      "product_name": "PixVerse V7",
+      "tagline": "A flagship AI video model for fast, precise production",
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Games"
+      ],
+      "total_upvote_count": 378,
+      "comment_discussions_count": 58,
+      "product_url": "https://www.producthunt.com/products/pixverse",
+      "thumbnail_url": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 3,
+      "product_name": "DFIRST",
+      "tagline": "One shared Claude Code agent for marketing teams",
+      "topics": [
+        "Design Tools",
+        "Marketing",
+        "Artificial Intelligence"
+      ],
+      "total_upvote_count": 291,
+      "comment_discussions_count": 65,
+      "product_url": "https://www.producthunt.com/products/dfirst",
+      "thumbnail_url": "https://ph-files.imgix.net/7bc103c9-d4ca-4cec-9dfe-c8c2239ac368.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
     }
   ],
   "week": [
     {
-      "rank": 0,
-      "product_name": "string",
-      "tagline": "string",
+      "rank": 1,
+      "product_name": "Buffy by Freebuff",
+      "tagline": "Your 100% free, unlimited personal AI assistant",
       "topics": [
-        "string"
+        "Productivity",
+        "Artificial Intelligence",
+        "Vibe coding"
       ],
-      "total_upvote_count": 0,
+      "total_upvote_count": 633,
       "comment_discussions_count": 0,
-      "product_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/..."
+      "product_url": "https://www.producthunt.com/products/freebuff-2",
+      "thumbnail_url": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 2,
+      "product_name": "Bond",
+      "tagline": "The AI manager for your work",
+      "topics": [
+        "Email",
+        "Productivity",
+        "Artificial Intelligence"
+      ],
+      "total_upvote_count": 566,
+      "comment_discussions_count": 44,
+      "product_url": "https://www.producthunt.com/products/bond-12",
+      "thumbnail_url": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 3,
+      "product_name": "Kilo Desktop",
+      "tagline": "Run coding agents side by side in one window",
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "total_upvote_count": 462,
+      "comment_discussions_count": 95,
+      "product_url": "https://www.producthunt.com/products/kilocode",
+      "thumbnail_url": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
     }
   ],
   "month": [
     {
-      "rank": 0,
-      "product_name": "string",
-      "tagline": "string",
+      "rank": 1,
+      "product_name": "beacon.sh",
+      "tagline": "Open-source self-improving memory for AI coding agents",
       "topics": [
-        "string"
+        "Open Source",
+        "Developer Tools",
+        "GitHub"
       ],
-      "total_upvote_count": 0,
-      "comment_discussions_count": 0,
-      "product_url": "https://example.com/...",
-      "thumbnail_url": "https://example.com/..."
+      "total_upvote_count": 614,
+      "comment_discussions_count": 163,
+      "product_url": "https://www.producthunt.com/products/asymptotelabs",
+      "thumbnail_url": "https://ph-files.imgix.net/6d868f52-320c-40d2-b20d-ce28773f8ff5.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 2,
+      "product_name": "Alsona",
+      "tagline": "AI agents that turn buying signals into booked sales calls",
+      "topics": [
+        "Sales",
+        "SaaS",
+        "Artificial Intelligence"
+      ],
+      "total_upvote_count": 588,
+      "comment_discussions_count": 225,
+      "product_url": "https://www.producthunt.com/products/alsona",
+      "thumbnail_url": "https://ph-files.imgix.net/c50aa249-8163-486f-84a1-9aaa96b4ec95.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
+    },
+    {
+      "rank": 3,
+      "product_name": "Wanaka Studio",
+      "tagline": "Make and publish 3D games with the first AI game engine",
+      "topics": [
+        "Artificial Intelligence",
+        "Games",
+        "No-Code"
+      ],
+      "total_upvote_count": 509,
+      "comment_discussions_count": 117,
+      "product_url": "https://www.producthunt.com/products/wanaka-studio",
+      "thumbnail_url": "https://ph-files.imgix.net/e046f162-a71f-463b-a770-e756983a9403.png?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&frame=1&h=48&w=48"
     }
   ],
   "_metadata": {
@@ -184,60 +289,87 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "product_launches": {
-    "product_name": "string",
-    "tagline": "string",
-    "description": "string",
+    "product_name": "Linear",
+    "tagline": "The product development system for teams and agents.",
+    "description": "Linear is a new species of product tool. Purpose-built for product teams with agent workflows at its core, it sets a new standard for planning and building products.\n\nLinear is the tool of choice for 20,000+ companies including OpenAI, Ramp, and Vercel.",
     "maker_user_profiles": [
-      {
-        "name": "string",
-        "headline": "string",
-        "profile_url": "https://example.com/...",
-        "avatar_url": "https://example.com/..."
-      }
+      "@laander",
+      "@cjc",
+      "@griveau"
     ],
-    "launch_date": "2026-01-01T12:00:00Z",
-    "total_upvote_count": 0,
-    "daily_rank": "string",
-    "comment_discussions_count": 0,
-    "external_website_link": "https://example.com/...",
-    "rating": 0.0,
-    "reviews_count": 0,
-    "followers_count": 0,
-    "pricing_type": "string",
-    "pricing_details": [
-      {}
-    ],
-    "logo_url": "https://example.com/...",
+    "launch_date": "2019-10-30",
+    "total_upvote_count": 2,
+    "daily_rank": null,
+    "comment_discussions_count": 1,
+    "external_website_link": "https://linear.app/?ref=producthunt&utm_source=producthunt",
+    "rating": 4.9,
+    "reviews_count": 480,
+    "followers_count": "3.3K",
+    "pricing_type": "Free",
+    "pricing_details": {
+      "price": 0,
+      "currency": "USD"
+    },
+    "logo_url": "https://ph-files.imgix.net/9d9aa008-ca0e-4f10-84a1-211ae6875f45.png?auto=format",
     "screenshot_urls": [
-      "https://example.com/..."
+      "https://ph-files.imgix.net/35d1d856-e430-4765-8be8-69e6d2b501c5.png?auto=format&fit=crop",
+      "https://ph-files.imgix.net/6e3637a5-34df-4be6-a901-e09a0ea27bfb.png?auto=format&fit=crop",
+      "https://ph-files.imgix.net/9adc9dbe-b061-4ee2-807a-e08c7d980198.png?auto=format&fit=crop"
     ],
-    "topics": [
-      "string"
-    ],
+    "topics": [],
     "categories": [
-      "string"
+      "Project management software",
+      "Issue tracking software",
+      "AI Agents"
     ],
-    "awards": [
-      "string"
-    ],
+    "awards": [],
     "social_links": {
-      "twitter": "string",
-      "facebook": "string",
-      "linkedin": "string",
-      "instagram": "string",
-      "github": "string"
+      "linkedin": "https://www.linkedin.com/company/linearapp/",
+      "twitter": "https://x.com/linear"
     },
     "positive_tags": [
-      "string"
+      "task management",
+      "fast performance",
+      "clean interface",
+      "project management",
+      "intuitive design"
     ],
     "negative_tags": [
-      "string"
+      "task management",
+      "fast performance",
+      "clean interface",
+      "project management",
+      "intuitive design"
     ],
     "similar_products": [
-      {}
+      {
+        "name": "Jira",
+        "url": "https://www.producthunt.com/products/jira"
+      },
+      {
+        "name": "Iteration X",
+        "url": "https://www.producthunt.com/products/iteration-x"
+      }
     ],
     "featured_reviews": [
-      {}
+      {
+        "author_name": "Leslie Depond",
+        "author_profile": "https://www.producthunt.com/@leslie_depond",
+        "rating": 4,
+        "date": "2026-04-09",
+        "positive_feedback": "Onboarding with Linear is near-instant, and the daily user experience is incredibly smooth. I’m a huge fan of the clean, focused interface and how seamlessly it integrates with Slack and GitHub. It’s exceptionally reliable—performance is snappy, and bugs are a rarity. While I’d love a bit more flexibility for custom workflows, I suspect that’s already on their roadmap. Highly recommended for…",
+        "negative_feedback": "limited customization",
+        "review_url": "https://www.producthunt.com/products/linear/reviews?review=491690"
+      },
+      {
+        "author_name": "Emma Burrows",
+        "author_profile": "https://www.producthunt.com/@emma_burrows1",
+        "rating": 4,
+        "date": "2025-01-27",
+        "positive_feedback": "project management",
+        "negative_feedback": "confusing structure",
+        "review_url": "https://www.producthunt.com/products/linear/reviews?review=203515"
+      }
     ]
   },
   "_metadata": {
