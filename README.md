@@ -2,14 +2,14 @@
 
 Scrape Product Hunt with a JSON API. This repo has working Python examples for DataGuru's Product Hunt scraper APIs: Product Hunt Leaderboard and Product Hunt Product Launch & Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Product Hunt APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Product Hunt Leaderboard](#product-hunt-leaderboard) | Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches and leaderboards including rank, upvotes, comments, and topics. | $0.0012 | [https://dataguru.cc/apis/producthunt-leaderboard/](https://dataguru.cc/apis/producthunt-leaderboard/) |
-| [Product Hunt Product Launch & Details](#product-hunt-product-launch-details) | Scrape Product Hunt product launch details, tagline, makers, upvotes, daily rank, pricing, reviews, awards, categories, and similar products. | $0.0022 | [https://dataguru.cc/apis/producthunt-product/](https://dataguru.cc/apis/producthunt-product/) |
+| [Product Hunt Leaderboard](#product-hunt-leaderboard) | Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches and leaderboards including rank, upvotes, comments, and topics. | $0.0008 | [https://dataguru.cc/apis/producthunt-leaderboard/](https://dataguru.cc/apis/producthunt-leaderboard/) |
+| [Product Hunt Product Launch & Details](#product-hunt-product-launch-details) | Scrape Product Hunt product launch details, tagline, makers, upvotes, daily rank, pricing, reviews, awards, categories, and similar products. | $0.0008 | [https://dataguru.cc/apis/producthunt-product/](https://dataguru.cc/apis/producthunt-product/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches and leaderboards including rank, upvotes, comments, and topics.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/leaderboard`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/producthunt-leaderboard/
 - Documentation: https://dataguru.cc/documentation/producthunt-leaderboard/
@@ -263,7 +263,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape Product Hunt product launch details, tagline, makers, upvotes, daily rank, pricing, reviews, awards, categories, and similar products.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/product`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/producthunt-product/
 - Documentation: https://dataguru.cc/documentation/producthunt-product/
