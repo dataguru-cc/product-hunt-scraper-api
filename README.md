@@ -45,7 +45,7 @@ Scrape Product Hunt daily, yesterday, weekly, or monthly top product launches an
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/leaderboard`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/producthunt-leaderboard/
 - Documentation: https://dataguru.cc/documentation/producthunt-leaderboard/
 
@@ -264,7 +264,7 @@ Scrape Product Hunt product launch details, tagline, makers, upvotes, daily rank
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/producthunt/product`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/producthunt-product/
 - Documentation: https://dataguru.cc/documentation/producthunt-product/
 
